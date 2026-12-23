@@ -15,3 +15,4 @@ Cómo ejecutarlo
 2. Instalar el cliente remoto de CoppeliaSim en Python:
    ```bash
    pip install coppeliasim-zmqremoteapi-client
+y dale play
